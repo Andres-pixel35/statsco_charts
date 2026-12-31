@@ -3,3 +3,4 @@ __pycache__/
 .ipynb_checkpoints/
 add_consulados_geojson.py
 scrape_elecciones.py
+notes.md
